@@ -81,3 +81,9 @@ body {
   background-color: #ccc !important;
   cursor: not-allowed;
 }
+.about-us-container {
+  /* ... otros estilos que ya tienes ... */
+  background-color: white; /* O color: #f4f9f4; */
+  color: white; /* ¡ESTA ES LA LÍNEA QUE DEBEMOS CAMBIAR! */
+  /* ... */
+}
