@@ -11,29 +11,49 @@ function ProductList() {
 
   const totalQuantity = cartItems.reduce((total, item) => total + item.quantity, 0);
 
-  const plantsArray = [
-    {
-      category: "Purificadoras de Aire",
-      plants: [
-        { name: "Planta de Serpiente", image: "https://images.unsplash.com/photo-1593482892290-f54927ae1bac?auto=format&fit=crop&w=400&q=80", cost: "$15", description: "Fácil cuidado, produce oxígeno por la noche." },
-        { name: "Lirio de la Paz", image: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=400&q=80", cost: "$18", description: "Limpia el aire e ilumina cualquier rincón." },
-        { name: "Planta de Araña", image: "https://images.unsplash.com/photo-1572688484438-313a6e50c333?auto=format&fit=crop&w=400&q=80", cost: "$12", description: "Excelente filtrando impurezas del aire." },
-        { name: "Pothos Dorado", image: "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=400&q=80", cost: "$14", description: "Hojas vibrantes en forma de corazón." },
-        { name: "Goma Elástica", image: "https://images.unsplash.com/photo-1520412099551-62b6bafeb5bb?auto=format&fit=crop&w=400&q=80", cost: "$22", description: "Hojas grandes y lustrosas." },
-        { name: "Aloe Vera", image: "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=400&q=80", cost: "$10", description: "Propiedades medicinales y purificadoras." }
-      ]
-    },
-    {
-      category: "Aromáticas",
-      plants: [
-        { name: "Lavanda", image: "https://images.unsplash.com/photo-1528183429752-a97d0bf99b5a?auto=format&fit=crop&w=400&q=80", cost: "$16", description: "Aroma relajante y flores hermosas." },
-        { name: "Menta", image: "https://images.unsplash.com/photo-1628556270448-4d4e4148e1b1?auto=format&fit=crop&w=400&q=80", cost: "$8", description: "Frescura instantánea para bebidas y alimentos." },
-        { name: "Romero", image: "https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=400&q=80", cost: "$11", description: "Fragancia distintiva ideal para la cocina." },
-        { name: "Albahaca", image: "https://images.unsplash.com/photo-1608686207856-001b95cf60ca?auto=format&fit=crop&w=400&q=80", cost: "$9", description: "Esencial para amantes de la cocina." },
-        { name: "Jazmín", image: "https://images.unsplash.com/photo-1592150621744-aca64f48394a?auto=format&fit=crop&w=400&q=80", cost: "$20", description: "Flores dulce y aromáticas." },
-        { name: "Tomillo", image: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=400&q=80", cost: "$9", description: "Hierba versátil de gran aroma." }
-      ]
-    },
+ // Ejemplo de cómo debe verse el arreglo de plantas en tu ProductList.jsx:
+const plantsArray = [
+  {
+    category: "Purificadoras de Aire",
+    plants: [
+      {
+        name: "Planta de Serpiente",
+        image: "https://images.unsplash.com/photo-1593482892290-f54927ae1bac?auto=format&fit=crop&w=600&q=80",
+        description: "Fácil cuidado, produce oxígeno por la noche.",
+        cost: "$15"
+      },
+      {
+        name: "Lirio de la Paz",
+        image: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80",
+        description: "Limpia el aire e ilumina cualquier rincón.",
+        cost: "$18"
+      },
+      {
+        name: "Planta de Araña",
+        image: "https://images.unsplash.com/photo-1572688484438-313a6e50c333?auto=format&fit=crop&w=600&q=80",
+        description: "Excelente filtrando formaldehído y xileno del aire.",
+        cost: "$12"
+      }
+    ]
+  },
+  {
+    category: "Aromáticas",
+    plants: [
+      {
+        name: "Menta",
+        image: "https://images.unsplash.com/photo-1628556270448-4d4e4148e1b1?auto=format&fit=crop&w=600&q=80",
+        description: "Aroma fresco e ideal para infusiones y cocina.",
+        cost: "$10"
+      },
+      {
+        name: "Lavanda",
+        image: "https://images.unsplash.com/photo-1528183429752-a97d0bf99b5a?auto=format&fit=crop&w=600&q=80",
+        description: "Aroma relajante y hermosas flores púrpuras.",
+        cost: "$14"
+      }
+    ]
+  }
+   ,
     {
       category: "Bajo Mantenimiento",
       plants: [
