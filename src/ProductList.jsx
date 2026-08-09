@@ -11,7 +11,7 @@ function ProductList() {
 
   const totalQuantity = cartItems.reduce((total, item) => total + item.quantity, 0);
 
- // Ejemplo de cómo debe verse el arreglo de plantas en tu ProductList.jsx:
+ 
 const plantsArray = [
   {
     category: "Purificadoras de Aire",
