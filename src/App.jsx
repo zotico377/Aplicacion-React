@@ -15,8 +15,18 @@ function App() {
     <div className="app-container">
       {!showProductList ? (
         <div className="landing-page">
-          <h1>Paradise Nursery</h1>
-          <p>Donde el verde se encuentra con la tranquilidad</p>
+          <h1 style={{ color: '#ffffff', textShadow: '2px 2px 4px rgba(0,0,0,0.8)' }}>
+            Paradise Nursery
+          </h1>
+          <p style={{ 
+            color: '#ffffff', 
+            fontSize: '1.4rem', 
+            fontWeight: '500',
+            textShadow: '2px 2px 4px rgba(0,0,0,0.8)',
+            margin: '10px 0 25px 0'
+          }}>
+            Donde el verde se encuentra con la tranquilidad
+          </p>
           <button className="get-started-btn" onClick={handleGetStartedClick}>
             Comenzar
           </button>
