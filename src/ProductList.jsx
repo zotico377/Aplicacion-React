@@ -18,13 +18,13 @@ const plantsArray = [
     plants: [
       {
         name: "Planta de Serpiente",
-        image: "https://images.unsplash.com/photo-1593482892290-f54927ae1bac?auto=format&fit=crop&w=600&q=80",
+        image: "https://cdn.pixabay.com/photo/2022/08/14/12/12/sansevieria-7385720_1280.jpg",
         description: "Fácil cuidado, produce oxígeno por la noche.",
         cost: "$15"
       },
       {
         name: "Lirio de la Paz",
-        image: "https://images.unsplash.com/photo-1593691509543-c55fb32e7355?auto=format&fit=crop&w=600&q=80",
+        image: "https://preview.redd.it/does-my-peace-lily-look-happy-v0-iim1ehqxreyg1.jpg?width=1080&crop=smart&auto=webp&s=41a79d16bd32badbe5095f49bc912dc3fe1f1f7f",
         description: "Limpia el aire e ilumina cualquier rincón.",
         cost: "$18"
       },
